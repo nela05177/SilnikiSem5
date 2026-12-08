@@ -149,7 +149,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ddb7ef86f39e3949884cea71cb3967f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EndPoint
-  levelName: Level 2
 --- !u!61 &114526692
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -343,7 +342,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.21459213, y: 0.84284997, z: -10}
+  m_LocalPosition: {x: -0.00000047683716, y: -0.000000090610996, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -463,8 +462,8 @@ Transform:
   m_GameObject: {fileID: 615891496}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.55, y: -1.03, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: 4.8308, y: -0.37, z: 0}
+  m_LocalScale: {x: 1.825, y: 2.1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -787,11 +786,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!4 &1976195040 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 5011930130532494403, guid: 49cfb5d6a1066174b8d8025eb285798f, type: 3}
-  m_PrefabInstance: {fileID: 5491779281492110090}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1978527663
 GameObject:
   m_ObjectHideFlags: 0
@@ -804,6 +798,7 @@ GameObject:
   - component: {fileID: 1978527665}
   - component: {fileID: 1978527664}
   - component: {fileID: 1978527667}
+  - component: {fileID: 1978527668}
   m_Layer: 0
   m_Name: CinemachineCamera
   m_TagString: Untagged
@@ -862,7 +857,7 @@ MonoBehaviour:
   m_StreamingVersion: 20241001
   m_LegacyPriority: 0
   Target:
-    TrackingTarget: {fileID: 1976195040}
+    TrackingTarget: {fileID: 0}
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
@@ -920,6 +915,18 @@ MonoBehaviour:
     MaxWindowSize: 0
     Padding: 0
   m_LegacyMaxWindowSize: -2
+--- !u!114 &1978527668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1978527663}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60cb9bf8307cb47428e4e967008af656, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraFollowPlayer
 --- !u!1 &1681267426721195960
 GameObject:
   m_ObjectHideFlags: 0
